@@ -151,7 +151,7 @@ void OPENAMP_DeInit()
 
 void OPENAMP_init_ept(struct rpmsg_endpoint *ept)
 {
-  rpmsg_init_ept(ept, "", RPMSG_ADDR_ANY, RPMSG_ADDR_ANY, NULL, NULL);
+  rpmsg_create_ept(ept, &rvdev.rdev, "", RPMSG_ADDR_ANY, RPMSG_ADDR_ANY, NULL, NULL);
 }
 
 int OPENAMP_create_endpoint(struct rpmsg_endpoint *ept, const char *name,
